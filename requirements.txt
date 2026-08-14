@@ -1,0 +1,31 @@
+# LLM & AI
+langchain
+langchain-community
+langchain-mistralai
+langchain-huggingface
+langchain-text-splitters
+langchain-chroma
+
+# Vector Database
+chromadb
+
+# Embeddings
+sentence-transformers
+
+# PDF Processing
+pypdf
+
+# Backend
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+requests
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
